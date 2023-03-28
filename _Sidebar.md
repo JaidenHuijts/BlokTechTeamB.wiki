@@ -1,11 +1,11 @@
 # Concept
-* Ideas and concept
+* [Ideas and concept](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Concept)
 * Competition research
 * Target audience
 * Job stories
 * Requirements
-* Design and styling
-* Interface
+* [Design and styling](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Design-and-styling)
+* [Interface](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Concept)
 
 # Features
 * Registreren
