@@ -1,6 +1,6 @@
 # Concept
 * [Ideas and concept](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Concept)
-* Competition research
+* [Competition research](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Competition-research)
 * Target audience
 * Job stories
 * Requirements
