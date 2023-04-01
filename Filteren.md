@@ -6,7 +6,10 @@ Een van de features die in onze app zit is filteren deze is uitgewerkt door Jaid
 
 ## Hoe doen andere apps/websites dit?
 
+
 ## Hoe word feature toegepast in de (web)app?
-In onze app is de filter toegepast in 
+In onze app is de filter toegepast nadat het account is aangemaakt en de favoriete festivals zijn opgegeven. Dit word opgeslagen in de filter zodat dit al mee gefilterd word aan de pagina. Je kan op de filterpagina filteren op de categorieën leeftijd, geslacht en je favoriete muziekgenre. Hieruit komen dan resultaten uit op de resultaten pagina. 
 
 ## Opbouw van code 
+
+AFMAKEN!!!
