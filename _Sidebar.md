@@ -9,8 +9,8 @@
 
 # Features
 * Registreren
-* Filteren
-* Liken binnen het filteren
+* Liken binnen het account
+* [Filteren](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Filteren)
 * Liken van matches
 
 # Configuration
