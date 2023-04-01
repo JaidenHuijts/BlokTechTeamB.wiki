@@ -20,7 +20,7 @@ Glance is een dating-app voor het festivalpubliek uit de VS. Door deze "Event dr
 
 ### Pluspunten
 ### Minpunten
-
-[https://www.datingsitekiezen.nl/nieuws/daten-op-festivals-met-de-glance-app/](https://www.datingsitekiezen.nl/nieuws/daten-op-festivals-met-de-glance-app/)
 ![image](https://user-images.githubusercontent.com/112852776/229304553-5df38e4d-d18a-4cbf-ab8f-03ba2dacdd31.png)
+[https://www.datingsitekiezen.nl/nieuws/daten-op-festivals-met-de-glance-app/](https://www.datingsitekiezen.nl/nieuws/daten-op-festivals-met-de-glance-app/)
+
 
