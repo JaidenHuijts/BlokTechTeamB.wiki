@@ -9,7 +9,7 @@
 
 # Features
 * Registreren
-* Liken binnen het account
+* [Liken](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Liken)
 * [Filteren](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Filteren)
 * Liken van matches
 
