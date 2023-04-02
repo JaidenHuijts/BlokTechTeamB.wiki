@@ -12,3 +12,9 @@ Tijdens het opstellen van de Job Stories gebruiken we telkens hetzelfde template
 * **Wanneer ik** iemand wil zoeken om iets mee te ondernemen **dan wil ik** kunnen zoeken op naam **zodat** de juiste persoon kan vinden
 * **Wanneer ik** met iemand match **dan wil ik** diegene kunnen chatten **zodat** ik een afspraak kan maken met diegene.
  
+
+De Job Story waarmee wij verder willen gaan is: 
+* **Wanneer ik** een nieuwe gebruiker ben **dan wil ik** mezelf binnen de app kunnen registeren **zodat** ik kan gaan filteren en liken en hopelijk zo mijn match kan vinden met iemand.
+
+![jobstory](https://user-images.githubusercontent.com/112865106/223805173-44d0bd22-2a24-4f40-ab00-51023d3841bb.png)
+
