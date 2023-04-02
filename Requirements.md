@@ -5,7 +5,7 @@ Om de gekozen Job Story verder toe te kunnen lichten maken wij gebruik van een R
 De Job Story die wij hebben gekozen om mee verder te gaan is: 
 **Wanneer ik** een nieuwe gebruiker ben **dan wil ik** mezelf binnen de app kunnen registeren **zodat** ik kan gaan filteren en liken en hopelijk zo mijn match kan vinden met iemand.
 
-**Must have. **
+**Must have.**
 * De gebruiker moet zich kunnen registreren.
 * De gebruiker moet de 'gelikede' afbeelding terug zien op een verzamelde overzichtpagina.
 * Er moet een like optie zijn binnen de applicatie.
