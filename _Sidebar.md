@@ -18,7 +18,7 @@
 * Linters and standards
 
 # Server side 
-* Templating engine
+* [Templating engine](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Templating-engine)
 * Application structure
 
 # Client side 
