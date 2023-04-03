@@ -16,13 +16,13 @@
 
 
 **Feature Liken:**
-* Mysteryland img: https://www.wearetravellers.nl/reistips/mysteryland-2020/
+* Mysteryland image: https://www.wearetravellers.nl/reistips/mysteryland-2020/
 <br>Logo: https://commons.wikimedia.org/wiki/File:Mysteryland_logo.png
-* Tomorrowland img: https://www.gigantstage.com/en/tomorrowland-2014-2/
+* Tomorrowland image: https://www.gigantstage.com/en/tomorrowland-2014-2/
 <br>Logo: https://www.busabout.com/tomorrowland-winter-2020
-* Zwarte cross img: https://www.wearetravellers.nl/europa/nederland/grootste-festivals-nederland/
+* Zwarte cross image: https://www.wearetravellers.nl/europa/nederland/grootste-festivals-nederland/
 <br>Logo: https://www.masterthecreation.nl/product/zwarte-cross-logo
-* Awakening img: https://www.markrichter.nl/portfolio/festival
+* Awakening image: https://www.markrichter.nl/portfolio/festival
 <br>Logo: https://www.id-t.com/brands/Monumental/awakenings-festival
 * Hartje: https://stackoverflow.com/questions/58371693/question-about-filling-empty-heart-on-uibutton-click 
 (kleur veranderd met programma binnen mijn laptop)
