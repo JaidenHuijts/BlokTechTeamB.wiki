@@ -8,7 +8,7 @@ Alle onderdelen uit de styleguide versterken elkaar. Door gebruik te maken van e
 Door in het kleurenpallet eigenlijk hetzelfde door te voeren als wat geldt voor het logo en de achtergrond, namelijk een contrast van licht en donker, trek je de gebruiker naar hetgeen wat uitgevoerd moet worden. Het valt op, dus trekt het je aandacht als dit nodig is, en hier hebben wij dan ook zeker gebruik van gemaakt (denk aan de border om het vlak om zo de achtergrond op te breken). 
 <br>Om in al deze, voor sommige mensen drukte, ook rust te brengen hebben we gekozen voor een schreefloze letter (font). Deze laten we binnen de webapplicatie in Auxilia, Auxilia Bold en Auxilia Black zien. Zo hebben we diverse onderdelen uit de font-family om onderscheid te kunnen maken binnen de teksten die nodig zijn. 
  
-<br><img src="https://user-images.githubusercontent.com/112865106/229619848-52bc39f3-ac86-4fc0-93f2-677f66844f35.jpg" width="60%" height="60%">
+<br><img src="https://user-images.githubusercontent.com/112865106/229619848-52bc39f3-ac86-4fc0-93f2-677f66844f35.jpg" width="80%" height="80%">
 
 
 
