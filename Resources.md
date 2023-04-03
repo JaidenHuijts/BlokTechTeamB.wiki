@@ -1,12 +1,19 @@
 ****Resources****
 ----
 
-Font: https://blogfonts.com/auxilia-black.font
-Img wireframe person: https://unsplash.com/photos/EJhY8XOi0qM
-img wireframe profile: https://unsplash.com/photos/8eYI8qcEFxI
+**Overall**
+<br>Font.
+<br>https://blogfonts.com/auxilia-black.font
+<br>Logo.
+<br>https://www.freepik.com/free-vector/music-festival-badges-template-design_38541705.htm#query=festival%20logo&position=2&from_view=search&track=ais
+<br>
 
-link logo:
-https://www.freepik.com/free-vector/music-festival-badges-template-design_38541705.htm#query=festival%20logo&position=2&from_view=search&track=ais
+**Wireframe**
+<br>Img match pagina.
+<br>https://unsplash.com/photos/EJhY8XOi0qM
+<br>Img profile.
+<br>https://unsplash.com/photos/8eYI8qcEFxI
+
 
 **Feature Liken:**
 <br>Mysteryland img: https://www.wearetravellers.nl/reistips/mysteryland-2020/
