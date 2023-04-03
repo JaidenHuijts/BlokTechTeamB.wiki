@@ -39,4 +39,3 @@ Het stappenplan dat wij altijd gebruiken binnen GitHub Desktop is:
 1. Vraag een pull request aan. 
 1. Zorg dat je samen met je teamgenoten elkaars code op je eigen laptop krijgt. 
 
-
