@@ -1,4 +1,4 @@
-****Requirements list****
+📍****Requirements list****
 ----
 Om de gekozen Job Story verder toe te kunnen lichten maken wij gebruik van een Requirement List. Deze zal aangeven wat nodig is, eventueel van toepassing zou kunnen zijn, en wat ik zou kunnen gebruiken binnen de applicatie. Of terwijl de Must have, Should have and Could have.
 
