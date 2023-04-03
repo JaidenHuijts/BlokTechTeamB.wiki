@@ -1,5 +1,3 @@
-****Templating engine****
-----
 ## Wat is een Templating Engine?
 Een Templating engine is een programma dat helpt bij het maken van webpagina's door het scheiden van de inhoud van de structuur. Het maakt het gemakkelijker om pagina's te maken door een sjabloon te maken met vaste structuur en variabele inhoud, waardoor webontwikkelaars tijd besparen en grote hoeveelheden content gemakkelijker kunnen beheren.
 
