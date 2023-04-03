@@ -1,4 +1,4 @@
-****Competition research****
+🏆 ****Competition research****
 ----
 
 Voor ons teamproject hebben wij gekozen om een festival maatje web app te maken waar jij je ideale persoon kan vinden om mee naar een festival te gaan. Hiervoor doen wij research naar andere soortgelijke websites of apps. Wat doe hun goed en wat kan verbeterd worden aan de app op website.
