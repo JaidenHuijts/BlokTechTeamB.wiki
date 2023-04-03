@@ -25,6 +25,5 @@
 * Progressive enhancement
 
 # Meta
-* [Recap](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Recap)
-* [Feedback](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Feedback) 
+* [Recap](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Recap) 
 * [Recources](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Resources)
