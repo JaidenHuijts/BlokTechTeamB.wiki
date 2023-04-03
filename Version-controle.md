@@ -14,20 +14,29 @@
 <br>Het maken van commits is geheel persoonlijk. Het is daarbij wel handig om bepaalde afspraken binnen het groepje te maken en deze vooral echt na te komen. 
 
 **Commit message.**
-<br>Zoals ik net al beschreef is het goed om met jezelf afspraken te maken over wanneer je een commit doet. Zelf vind ik het handig om dit te doen als ik een hele dag aan mijn code heb gezeten, om dit dan te committen naar mijn GitHub. Zo zorg ik ervoor dat ik altijd mijn oudere versies terug kan halen als ik de dag erna een fout heb gemaakt die ik dan niet meer terug kan draaien.
+<br>Zoals net al beschreven is het goed om afspraken te maken over wanneer je een commit doet en vooral hoe. Nu we in een groep werken is het verstandig om zo nu en dan je code naar je eigen branche te pushen, zo kan je ook altijd terug naar een eventuele eerdere versie. Gezamenlijk hebben we dan ook een aantal afspraken gemaakt over de commit berichten naar een aantal standaard regels die er al zijn.
 
-Bij het schrijven van een commit message komen wel wat standaard regels kijken.
+De standaard regels en onze gemaakte afspraken voor een commit bericht zijn:
 * Niet meer dan 50-75 tekens gebruiken (bij meer krijg je hier zelf een melding van ter herinnering).
 * Onderwerp regel nooit afsluiten met een punt achter de zin.
 * Gebruik een hoofdletter bij elke nieuwe regel, opsomming etc.
 * Gebruik de gebiedende wijs in de onderwerpregel. 
 * Gebruik het lichaam van je commit-bericht om uit te leggen wat en waarom vs. hoe?
+* Schrijf het in het Nederlands
+* Beschrijf wat je hebt aangepast/veranderd (makkelijk om eventueel code terug te halen)
+
 
 
 **Cli**
-<br>Om mijn werk te kunnen committen naar GitHub heb ik ervoor gekozen om mijn terminal te gebruiken. Waarom? Dit is de manier hoe ik hem heb aangeleerd en tot op heden nog steeds goed voor mij werkt, never change a winning team right?
-Het stappenplan wat ik altijd gebruik binnen mijn terminal gaat als volgt:
-1. Ga naar de juiste map met ```ls``` en ```cd```
-1. Git add . (de punt om de gehele map mee te nemen, mocht je 1 document willen doen vervang je de . door de bestandsnaam)
-1. Git commit -m 'hier komt de commit message, je aanpassing'
-1. Git push
+<br>Om werk naar GitHub te pushen kan je diverse manieren gebruiken, denk aan bijvoorbeeld de terminal op je eigen laptop of het gebruik van Github Desktop. Tijdens dit groepsproject hebben we ervoor gekozen om voornamelijk te werken met GitHub Desktop. Waarom? Dit biedt een duidelijk overzicht, vooral met het werken binnen diverse branches. Het is een snelle koppeling met je GitHub binnen de browser. 
+Het stappenplan dat wij altijd gebruiken binnen GitHub Desktop is: 
+1. Open je GitHub Desktop programma op je laptop, heb je hem nog niet? [Installeer het dan hier](https://desktop.github.com). 
+1. Schrijf code, in bijvoorbeeld Visual Studio Code.
+1. GitHub Desktop laat je aanpassingen zien en ```add``` dit dus voor jou.
+1. Schrijf een commit bericht.
+1. ```Commit``` het naar jouw eigen branch.
+1. ```Push``` het naar je GitHub repository.
+1. Vraag een pull request aan. 
+1. Zorg dat je samen met je teamgenoten elkaars code op je eigen laptop krijgt. 
+
+
