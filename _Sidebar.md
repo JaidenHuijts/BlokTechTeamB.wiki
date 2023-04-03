@@ -14,7 +14,7 @@
 * Liken van matches
 
 # Configuration
-* Version controle
+* [Version Controle](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Version-controle)
 * Linters and standards
 
 # Server side 
