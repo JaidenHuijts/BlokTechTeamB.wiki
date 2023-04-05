@@ -24,5 +24,7 @@ De Job Story die wij hebben gekozen om mee verder te gaan is:
 **Could have.**
 * Binnen de app is er een optie om te kunnen chatten met de personen waarmee je bent gematched.
 * Binnen de applicatie is er een mogelijkheid om direct kaartjes te kunnen kopen voor een festival naar keuze. 
+* De gebruiker kan niet registreren op een mail die al bestaat
+* De gebruiker krijgt een popup wanneer de data die hij ingevult heeft niet correct is
 
 Nu wij onze requirement list hebben vastgesteld is het tijd om verder te gaan kijken naar de [interface](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Concept) van de webapplicatie.
