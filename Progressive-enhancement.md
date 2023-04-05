@@ -14,3 +14,10 @@ Deze taart is een mooie metafoor voor het begrip:
 Wij hebben progressive enhancement toegepast bij het liken van festivals. Zo kun je de festivals toevoegen zonder dat de pagina refresht. Dit maakt te gebruikerservaring beter om dat je niet een nieuwe request hoeft te sturen waardoor het sneller verloopt. Als je traag internet hebt dan is het vervelend als de site constant bezig is met laden.
 
 ![Screenshot 2023-04-05 at 14 49 24](https://user-images.githubusercontent.com/56078226/230085284-59c70de9-4ebc-4b43-b367-4a5deca4316f.png)
+
+# First HTML, dan CSS, dan Javascript
+
+# Bronnen
+* https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+* https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
