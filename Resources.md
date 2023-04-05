@@ -26,3 +26,7 @@
 <br>Logo: https://www.id-t.com/brands/Monumental/awakenings-festival
 * Hartje: https://stackoverflow.com/questions/58371693/question-about-filling-empty-heart-on-uibutton-click 
 (kleur veranderd met programma binnen mijn laptop)
+
+**Progressive enhancement**
+* https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+* https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
