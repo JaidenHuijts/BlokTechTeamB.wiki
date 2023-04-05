@@ -19,7 +19,7 @@
 
 # Server side 
 * [Templating engine](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Templating-engine)
-* Application structure
+* [Application structure](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Application-structure)
 
 # Client side 
 * [Progressive Enhancement](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Progressive-enhancement)
