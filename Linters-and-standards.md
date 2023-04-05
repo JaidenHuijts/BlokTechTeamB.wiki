@@ -1,7 +1,7 @@
 :shirt:****Linters and standards****
 ----
 
-**Wat zijn linters?**
+**Wat zijn linters?**<br>
 Linters kan je beschouwen als een soort hulpje, ze zorgen ervoor dat je code clean is en behoeden je op eventueel errors die plaatsvinden. Dit kan voor vrijwel alle vormen van code (HTML/CSS/JS etc). Om uit te zoeken welke voor mij het beste zou werken heb ik 3 linters naast elkaar gelegd en wat voordelen van elke op een rijtje gezet.
 
 **ESLint**
