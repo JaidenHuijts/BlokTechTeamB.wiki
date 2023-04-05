@@ -13,9 +13,6 @@
 <br>
 
 **Hoe wordt de feature binnen de webapplicatie gebruikt?**
-<br>Onze webapplicatie bestaat natuurlijk uit diverse features die samen komen en elkaar versterken. Één daarvan is mijn feature: liken. Deze zal zichtbaar worden nadat je je hebt geregistreerd en je profiel wilt gaan uitbreiden en verder personaliseren. Op de like pagina krijg je een aanbod te zien van festivals die je een like kan geven, maar natuurlijk ook weer kan disliken. Vervolgens kan je met de button door naar het volgende onderdeel: het filteren, dat wordt door iemand anders uit mijn groepje opgepakt. Wanneer je vervolgens ook dat deel hebt doorstaand zal je komen bij het match gedeelte en is hier ook een navigatie bovenin zichtbaar. Mocht je een overzicht willen zien van je likes (en filters) zal die kunnen terug zien op de 'profiel pagina'. 
-
-
 <br>Onze applicatie begint bij de login pagina die door gebrek aan tijd en personen niet is uitgewerkt. gelukkig kun je vanaf daar meteen door naar de registreer pagina, Hier vul je je eigen informatie in, wanneer je niet alle informatie invult refresht ie de pagina, als ik meer tijd had gehad had ik een popup gebruikt om te laten zien dat je niet alle informatie hebt ingevuld. wanneer je alles correct ingevuld hebt wordt je naar de profielpagina gestuurd waar je al je data te zien krijgt.
 
 **Opbouw van de code.**
