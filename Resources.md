@@ -33,3 +33,6 @@
 
 **Competition research**
 [https://www.datingsitekiezen.nl/nieuws/daten-op-festivals-met-de-glance-app/](https://www.datingsitekiezen.nl/nieuws/daten-op-festivals-met-de-glance-app/)
+
+**Target Audience**
+[https://festileaks.com/2020/06/81-van-de-festivalgangers-is-er-weer-klaar-voor/](https://festileaks.com/2020/06/81-van-de-festivalgangers-is-er-weer-klaar-voor/)
