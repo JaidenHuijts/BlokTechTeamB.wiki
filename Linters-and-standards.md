@@ -14,5 +14,5 @@ Een aantal voordelen van ESLint zijn:
 * Het is via de console te gebruiken
 
 
-Conclusie
+**Conclusie**<br>
 Wij hebben in ons project alleen een linter voor js gebruikt aangezien het meeste van de belangrijke code hierin is geschreven. hierom hebben we ESLint gebruikt, dit hebben we ook gedaan omdat de meeste van ons groepje dit al eerder hebben gebruikt en het de beste was die uit de meeste research van ons individuelen project kwam. 
