@@ -22,7 +22,7 @@
 * Application structure
 
 # Client side 
-* Progressive enhancement
+* [Progressive Enhancement](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Progressive-enhancement)
 
 # Meta
 * [Recap](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Recap) 
