@@ -15,7 +15,7 @@ Wij hebben progressive enhancement toegepast bij het liken van festivals. Zo kun
 
 ![Screenshot 2023-04-05 at 14 49 24](https://user-images.githubusercontent.com/56078226/230085284-59c70de9-4ebc-4b43-b367-4a5deca4316f.png)
 
-# First HTML, dan CSS, dan Javascript
+- First HTML, dan CSS, dan Javascript
 
 # Bronnen
 * https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
