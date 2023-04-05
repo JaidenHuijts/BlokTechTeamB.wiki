@@ -6,6 +6,8 @@ Binnen mijn applicatie heb je natuurlijk te maken met de client/server flow, wat
 Binnen onze webapplicatie zullen er behoorlijk wat interacties zijn met de server vanaf de clientside. Onze app heeft behoorlijk veel features dus ook veel interactie, ik zal hier per interactie aangeven wat de stappen zouden zijn
 
 
+***
+
 
 **Registreren**
 
@@ -20,6 +22,10 @@ De server-side stappen op deze acties zouden dan kunnen zijn:
 1. De server opent de registreer pagina
 2. De server slaat de formulierdata op in een database
 3. De server rendered de profielpagina met deze informatie
+
+
+***
+
 
 **Liken**
 
@@ -36,6 +42,9 @@ De server-side stappen op deze acties zouden dan kunnen zijn:
 3. De server rendered de gelikete festivals op de profielpagina
 
 
+***
+
+
 **Filteren**
 
 De client-side stappen zouden kunnen zijn:
@@ -49,6 +58,10 @@ De server-side stappen op deze acties zouden dan kunnen zijn:
 1. De server opent de filterpagina
 2. De server slaat zijn preferenties op in de database
 3. De server rendered de matching pagina met de filters toegepast op de content
+
+
+***
+
 
 **Matchen**
 
