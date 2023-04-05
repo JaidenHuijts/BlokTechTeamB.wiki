@@ -17,7 +17,5 @@ Wij hebben progressive enhancement toegepast bij het liken van festivals. Zo kun
 
 HTML First, then CSS, then Javascript
 
-# Bronnen
-* https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
-* https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
 
