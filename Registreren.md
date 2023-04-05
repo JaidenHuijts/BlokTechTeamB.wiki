@@ -1,4 +1,4 @@
-:chart:****Feature: Registreren****
+:registered:****Feature: Registreren****
 ----
 
 **Over de feature**
