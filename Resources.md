@@ -30,3 +30,6 @@
 **Progressive enhancement**
 * https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 * https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+**Competition research**
+[https://www.datingsitekiezen.nl/nieuws/daten-op-festivals-met-de-glance-app/](https://www.datingsitekiezen.nl/nieuws/daten-op-festivals-met-de-glance-app/)
