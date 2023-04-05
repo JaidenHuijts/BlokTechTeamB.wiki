@@ -13,4 +13,5 @@ In onze app is de filter toegepast nadat het account is aangemaakt en de favorie
 
 ## Opbouw van code 
 
-AFMAKEN!!!
+<img width="914" alt="Schermafbeelding 2023-04-05 om 14 03 10" src="https://user-images.githubusercontent.com/112852776/230075537-bd4e69d8-b5d3-48ef-b34d-46b497bd624e.png">
+<img width="633" alt="Schermafbeelding 2023-04-05 om 14 03 43" src="https://user-images.githubusercontent.com/112852776/230075549-a2454810-5a0e-45c4-bf30-df3be61ae5c2.png">
