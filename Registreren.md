@@ -17,9 +17,9 @@
 
 **Opbouw van de code.**<br>
 
-EJS:
+EJS:<br>
 ![image](https://user-images.githubusercontent.com/91873549/230075285-a12bf7d5-c743-4ce8-8864-532950635d44.png)<br>
 
-JS:
+JS:<br>
 ![image](https://user-images.githubusercontent.com/91873549/230075423-cf84a7c4-6475-466a-9ac9-b8405713dded.png)<br>
 
