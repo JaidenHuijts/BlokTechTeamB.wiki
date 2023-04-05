@@ -11,7 +11,7 @@
 * [Registreren](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Registreren)
 * [Liken](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Liken)
 * [Filteren](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Filteren)
-* Liken van matches
+* [Matchen](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Matchen)
 
 # Configuration
 * [Version Controle](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Version-controle)
