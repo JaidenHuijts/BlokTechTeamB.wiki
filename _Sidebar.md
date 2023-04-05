@@ -15,7 +15,7 @@
 
 # Configuration
 * [Version Controle](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Version-controle)
-* Linters and standards
+* [Linters and standards](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Linters-and-standards)
 
 # Server side 
 * [Templating engine](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Templating-engine)
