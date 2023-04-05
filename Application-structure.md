@@ -1,4 +1,4 @@
-****Application structure****
+👩🏼‍💻****Application structure****
 ----
 
 Binnen mijn applicatie heb je natuurlijk te maken met de client/server flow, wat gebeurt er voor en achter de 'schermen'. Ook wel met backend en frontend. Binnen mijn concept werk ik met de feature liken. Dit is dan ook het voornamelijkste doel wat behaald moet worden binnen mijn applicatie. Om dit doel te kunnen bereiken zal de gebruiker wat gaan doen, waar de server op zal gaan reageren.
