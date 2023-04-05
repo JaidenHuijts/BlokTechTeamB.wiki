@@ -5,8 +5,6 @@
 <br> Wanneer je FESTFLIRT wilt gebruiken moet je natuurlijk een profiel aanmaken, dus begin je met registreren! Deze Pagina wordt gemaakt door Stef Keuken. Hier kun je allerlei data invoeren om zo je profiel compleet te maken.
 
 **Hoe doen andere dit?**
-<br>De functie liken is momenteel bijna niet meer binnen een applicatie weg te denken. Het bied een stap om hetgeen waar jij in geïnteresseerd bent makkelijk terug te vinden. Onderstaand in de afbeelding zie je het ook overal terug komen. Het is vrijwel nooit de hoofdfunctie maar dat is over het algemeen ook niet van toepassing. De gebruikers weten vaak welke functie erachter te vinden is en daarom voor developers aantrekkelijk om gebruik van te maken. 
-
 <br>De Functie registreren is al bijna zo oud als het internet :). van data opslaan tot preferenties aangeven. Het blijft nodig bij elke moderne webapp. Iedereen kent ook wel het formulier dat je krijgt als je de pagina opent. Het is een standaard lijst met lijntjes waar jij je eigen data op neerzet.
 
 ![download](https://user-images.githubusercontent.com/91873549/230070619-1a4f4e69-deaf-4ad4-9b88-bd5e40e99819.jpg)
