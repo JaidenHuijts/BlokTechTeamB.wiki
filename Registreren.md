@@ -11,7 +11,6 @@
 
 <br>De Functie registreren is al bijna zo oud als het internet :). Maar het blijft nodig bij elke moderne webapp.
 
-<br>![download](https://user-images.githubusercontent.com/91873549/230070489-412c16aa-d119-4af7-8ae5-fdf0d3dbb7be.jpg width="60%" height="60%")
 ![download](https://user-images.githubusercontent.com/91873549/230070619-1a4f4e69-deaf-4ad4-9b88-bd5e40e99819.jpg)
 
 <br><img src="https://user-images.githubusercontent.com/112865106/229377118-cf117c0e-8097-4d60-80c7-201ff232c04a.jpg" width="60%" height="60%">
