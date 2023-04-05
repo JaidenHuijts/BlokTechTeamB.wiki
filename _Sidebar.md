@@ -8,7 +8,7 @@
 * [Interface](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Interface)
 
 # Features
-* Registreren
+* [Registreren](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Registreren)
 * [Liken](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Liken)
 * [Filteren](https://github.com/JaidenHuijts/BlokTechTeamB/wiki/Filteren)
 * Liken van matches
